@@ -1,0 +1,10 @@
+subject = []
+sub1 = int(input("Enter the marks:"))
+subject.append(sub1)
+sub2 = int(input("Enter the marks:"))
+subject.append(sub2)
+sub3 = int(input("Enter the marks:"))
+sub4 = int(input("Enter the marks:"))
+subject.append(sub4)
+print(subject)
+print(sum(subject))

@@ -1,10 +1,4 @@
-subject = []
-sub1 = int(input("Enter the marks:"))
-subject.append(sub1)
-sub2 = int(input("Enter the marks:"))
-subject.append(sub2)
-sub3 = int(input("Enter the marks:"))
-sub4 = int(input("Enter the marks:"))
-subject.append(sub4)
-print(subject)
-print(sum(subject))
+
+#finding no. of zeroes in tuple
+a = (7,0,8,0,0,9)
+print(a.count(0))
